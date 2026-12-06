@@ -2,6 +2,8 @@
 
 Ideas parked for after v1. Nothing here is committed work. Each entry graduates into a `.scratch/<feature>/` issue when it gets picked up.
 
+## Button to copy search term so that a new tab isn't required
+
 ## Machine-readable API
 
 A JSON or GraphQL endpoint so other tools can read scan results without scraping the HTML. The current router only serves rendered pages, so anything programmatic has to parse markup. Decide JSON vs GraphQL once the query shapes are clearer. JSON is the smaller step.
