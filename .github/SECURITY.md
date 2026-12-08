@@ -41,4 +41,4 @@ Any deployment that exposes the raw server past loopback is trusted-network only
 
 ## Release supply chain
 
-The publish workflow ([`workflows/docker-publish.yml`](workflows/docker-publish.yml)) re-runs `cargo deny check --config tools/deny.toml all` on the tagged commit before the image builds, so a red advisory or license check blocks publish even if the tag was cut against a red `main`.
+The publish workflow ([`workflows/docker-publish.yml`](workflows/docker-publish.yml)) re-runs `cargo deny --config tools/deny.toml check all` on the tagged commit before the image builds, so a red advisory or license check blocks publish even if the tag was cut against a red `main`.
