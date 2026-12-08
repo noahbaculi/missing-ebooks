@@ -34,7 +34,9 @@ multiple-versions = "deny"
 skip = [
   # syn 3.x is the new common version; some transitives still pull syn 2.x.
   { name = "syn", version = "=2.0.119" },
-  { name = "syn", version = "=3.0.6" },
+  # `anstream` pulls windows-sys 0.101 while other transitives stay on older releases
+  { name = "windows-link", version = "=0.101.0" },
+  { name = "windows-sys", version = "=0.101.0" },
 ]
 
 [sources]
